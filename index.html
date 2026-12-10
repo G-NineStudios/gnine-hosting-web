@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G-Nine Hosting · Servidores de Minecraft a precio justo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Press+Start+2P&display=swap">
+<style>
+:root{--bg:#f6f4fb;--bg2:#ece8f6;--card:#fff;--tx:#1d1830;--mu:#665f80;--ac:#7e60d8;--ac2:#6444bf;--bd:#e2dcf0;--pro:#14a898;--pro2:#0d7d70;--on:#fff;--sh:0 8px 28px rgba(60,30,120,.08);--nav:rgba(246,244,251,.85);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120f1c;--bg2:#181326;--card:#1c1730;--tx:#ece8f7;--mu:#a69dc2;--ac:#a78bfa;--ac2:#c4b5fd;--bd:#2d2645;--pro:#2dd4bf;--pro2:#5eead4;--on:#14102a;--sh:0 8px 28px rgba(0,0,0,.4);--nav:rgba(18,15,28,.85);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#120f1c;--bg2:#181326;--card:#1c1730;--tx:#ece8f7;--mu:#a69dc2;--ac:#a78bfa;--ac2:#c4b5fd;--bd:#2d2645;--pro:#2dd4bf;--pro2:#5eead4;--on:#14102a;--sh:0 8px 28px rgba(0,0,0,.4);--nav:rgba(18,15,28,.85);color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);backdrop-filter:blur(10px);z-index:30}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font:.72rem/1 "Press Start 2P",monospace;color:var(--ac2);letter-spacing:.02em}
+nav a.l{color:var(--mu);text-decoration:none;font-size:.92rem;margin-left:18px}
+nav a.l:hover{color:var(--ac2)}
+@media(max-width:560px){nav a.l.h{display:none}}
+.hero{position:relative;overflow:hidden;text-align:center;padding:72px 0 64px;background:radial-gradient(60% 70% at 50% 0%,color-mix(in srgb,var(--ac) 22%,transparent),transparent 70%),radial-gradient(40% 50% at 90% 30%,color-mix(in srgb,var(--pro) 18%,transparent),transparent 70%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--bd) 1px,transparent 1px),linear-gradient(90deg,var(--bd) 1px,transparent 1px);background-size:40px 40px;opacity:.45;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%)}
+.hero .w{position:relative}
+.eye{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ac2);background:color-mix(in srgb,var(--ac) 14%,transparent);border-radius:999px;padding:4px 14px;margin-bottom:14px}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.08;margin:0 0 16px;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--ac),var(--pro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mu);max-width:620px;margin:0 auto 26px;font-size:1.08rem}
+.btn{display:inline-block;background:var(--ac);color:var(--on);font-weight:700;padding:13px 26px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font:600 1rem Outfit,system-ui,sans-serif;margin:0 5px 10px;box-shadow:0 6px 18px color-mix(in srgb,var(--ac) 35%,transparent);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:none;color:var(--ac2);border:1.5px solid var(--ac);box-shadow:none}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+.stats span{background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:6px 16px;font-size:.88rem;color:var(--mu)}
+section{padding:44px 0}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(1.6rem,3.5vw,2.1rem);margin:0 0 6px;font-weight:800}
+.sub{color:var(--mu);margin:0 0 26px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:var(--sh)}
+.feat .ic{font-size:1.6rem;display:block;margin-bottom:6px}
+.feat h3{margin:0 0 4px;font-size:1.05rem}
+.feat p{margin:0;color:var(--mu);font-size:.93rem}
+.tog{display:inline-flex;border:1px solid var(--bd);border-radius:999px;padding:4px;margin-bottom:24px;background:var(--card)}
+.tog button{border:0;background:none;color:var(--mu);padding:9px 20px;border-radius:999px;cursor:pointer;font:600 .95rem Outfit,system-ui,sans-serif}
+.tog button.on{background:var(--ac);color:var(--on)}
+.gama{margin-bottom:40px;--a:var(--ac);--a2:var(--ac2)}
+.gama.pro{--a:var(--pro);--a2:var(--pro2)}
+.gh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.gh h3{margin:0;font-size:1.4rem;color:var(--a2)}
+.chip{font-size:.78rem;border:1px solid var(--a);color:var(--a2);border-radius:999px;padding:2px 12px}
+.spec{color:var(--mu);font-size:.93rem;margin:6px 0 18px}
+.plan{display:flex;flex-direction:column;gap:6px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.plan::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--a)}
+.plan:hover{transform:translateY(-4px)}
+.plan.rec{outline:3px solid var(--a);box-shadow:0 0 0 6px color-mix(in srgb,var(--a) 20%,transparent)}
+.plan .n{font-weight:800;font-size:1.1rem;margin-top:4px}
+.plan .ramb{font-size:2.3rem;font-weight:800;line-height:1;color:var(--a2)}
+.plan .ramb small{font-size:.9rem;color:var(--mu);font-weight:600}
+.plan .p{font-size:1.35rem;font-weight:800;margin-top:6px}
+.plan .p small{font-size:.85rem;font-weight:500;color:var(--mu)}
+.plan .s{font-size:.85rem;color:var(--a2)}
+.plan ul{list-style:none;margin:8px 0;padding:10px 0 0;border-top:1px dashed var(--bd);display:grid;gap:5px;font-size:.9rem}
+.plan li{display:flex;justify-content:space-between;gap:8px}
+.plan li span{color:var(--mu)}
+.plan .id{font-size:.86rem;color:var(--mu);margin-top:auto}
+.tag{font-size:.72rem;background:var(--a);color:var(--on);border-radius:6px;padding:2px 8px;font-weight:700;align-self:flex-start}
+.badge{position:absolute;right:12px;top:16px;font-size:.72rem;background:var(--a);color:var(--on);border-radius:6px;padding:2px 8px;font-weight:700}
+.calc{display:grid;gap:26px;grid-template-columns:1.1fr .9fr;padding:26px}
+@media(max-width:800px){.calc{grid-template-columns:1fr}}
+.q{margin-bottom:22px}
+.q>b{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.q>b em{font-style:normal;color:var(--ac2);font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:999px;padding:8px 14px;cursor:pointer;font:500 .9rem Outfit,system-ui,sans-serif}
+.chips button.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 18%,transparent);color:var(--ac2);font-weight:600}
+input[type=range]{width:100%;accent-color:var(--ac);height:28px;cursor:pointer}
+.sw{display:flex;align-items:center;gap:12px;margin-bottom:12px;cursor:pointer;font-size:.95rem}
+.sw input{position:absolute;opacity:0}
+.sw i{flex:none;width:42px;height:24px;border-radius:999px;background:var(--bd);position:relative;transition:background .2s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw input:checked+i{background:var(--ac)}
+.sw input:checked+i::after{transform:translateX(18px)}
+.sw input:focus-visible+i{outline:2px solid var(--ac);outline-offset:2px}
+.res{background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 12%,var(--bg)),var(--bg));border:1px solid var(--bd);border-radius:16px;padding:22px;align-self:start;position:sticky;top:76px}
+.res .lbl{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
+.res .big{font-size:1.9rem;font-weight:800;color:var(--ac2);line-height:1.15}
+.res .why{color:var(--mu);font-size:.92rem;margin:6px 0 12px}
+.meter{height:10px;background:var(--bd);border-radius:99px;overflow:hidden;margin:4px 0 4px}
+.meter div{height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2));border-radius:99px}
+.mt{font-size:.8rem;color:var(--mu);display:flex;justify-content:space-between}
+.res .pr{font-size:1.3rem;font-weight:800;margin:12px 0 0}
+.res .alt2{margin-top:12px;padding-top:12px;border-top:1px dashed var(--bd);font-size:.9rem;color:var(--mu)}
+.warn{color:#e8590c;font-size:.9rem;margin-top:8px}
+ul.ex{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ul.ex li{display:flex;justify-content:space-between;gap:14px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 20px}
+ul.ex b{color:var(--ac2);white-space:nowrap}
+.cta{text-align:center;padding:40px 20px;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 16%,var(--card)),color-mix(in srgb,var(--pro) 14%,var(--card)))}
+.soon{margin-left:14px;font-size:.75rem;font-weight:700;background:var(--ac);color:var(--on);border-radius:999px;padding:4px 12px}
+.notice{max-width:640px;margin:22px auto 0;background:var(--card);border:1px solid var(--ac);border-radius:14px;padding:14px 18px;font-size:.95rem;color:var(--mu);text-align:left}
+.notice b{color:var(--ac2)}
+footer{text-align:center;color:var(--mu);font-size:.85rem;padding:30px 0 44px}
+</style>
+</head>
+<body>
+<nav><div class="w"><span class="logo">⛏ G-NINE</span><div><a class="l h" href="#calculadora">Calculadora</a><a class="l h" href="#planes">Planes</a><span class="soon">Próximamente</span></div></div></nav>
+
+<div class="hero"><div class="w">
+  <span class="eye">Hosting de Minecraft · Próximamente</span>
+  <h1>Servidores dedicados a <span>precio justo</span></h1>
+  <p class="lead">Monta tu servidor con tus amigos (Vanilla, plugins o modpacks pesados en 1.20+) sin dejarte un dineral ni lidiar con paneles complicados. Hardware dedicado, rendimiento real y trato directo.</p>
+  <a class="btn" href="#calculadora">Encuentra tu plan</a><a class="btn o" href="#planes">Ver planes</a>
+  <div class="stats"><span>Primer mes desde 3 €</span><span>Prueba gratis 3 días</span><span>Sin permanencia</span><span>Entrega lista para jugar</span></div><div class="notice">🚧 <b>Próximamente.</b> Los servidores de ambas gamas todavía no están disponibles. Esta página es solo informativa: aquí puedes ver los planes y precios previstos.</div>
+</div></div>
+
+<section><div class="w">
+  <h2>Por qué elegir G-Nine Hosting</h2>
+  <p class="sub">No eres un número de ticket más: cuidamos cada servidor como si fuera el nuestro.</p>
+  <div class="grid">
+    <div class="card feat"><span class="ic">🖥️</span><h3>Panel Pterodactyl</h3><p>Usuario y contraseña privados, consola en vivo, gestor de archivos y SFTP.</p></div>
+    <div class="card feat"><span class="ic">🌐</span><h3>IP limpia</h3><p>Subdominio personalizado gratis, sin puertos raros ni VPNs.</p></div>
+    <div class="card feat"><span class="ic">🧰</span><h3>Entrega lista para jugar (gratis)</h3><p>Instalamos Vanilla, Paper, Fabric, NeoForge o tu modpack, optimizado y con el mapa pregenerado antes de entregártelo.</p></div>
+    <div class="card feat"><span class="ic">♾️</span><h3>Sin límite de slots</h3><p>El límite real lo marcan los mods y la RAM elegida.</p></div>
+    <div class="card feat"><span class="ic">💬</span><h3>Atención directa por Discord</h3><p>Contacto conmigo en un canal privado para mods, plugins, errores o dudas, sin esperar horas a un soporte automático.</p></div>
+    <div class="card feat"><span class="ic">🔓</span><h3>Sin permanencia y con margen</h3><p>Cancela cuando quieras. Si un mes necesitáis unos días extra para reunir el pago entre amigos, no cortamos el servicio de golpe.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="calculadora"><div class="w">
+  <h2>Calculadora de planes</h2>
+  <p class="sub">Mueve los deslizadores y te sugerimos el plan más ajustado.</p>
+  <div class="card calc">
+    <div>
+      <div class="q"><b>¿Qué tipo de servidor?</b><div class="chips" id="t"></div></div>
+      <div class="q"><b>Jugadores a la vez <em id="jv"></em></b><input type="range" id="j" min="1" max="40" value="8"></div>
+      <div class="q"><b>Presupuesto máximo <em id="bv"></em></b><input type="range" id="b" min="4" max="21" value="21"></div>
+      <label class="sw"><input type="checkbox" id="ssd"><i></i>Prefiero SSD (carga de chunks más rápida)</label>
+      <label class="sw"><input type="checkbox" id="full"><i></i>Quiero la máquina entera para mí</label>
+      <label class="sw"><input type="checkbox" id="big"><i></i>Mundo grande o mapa web (Dynmap / BlueMap)</label>
+    </div>
+    <div class="res" id="res" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Ofertas de bienvenida</h2>
+  <p class="sub">Empieza gastando muy poco.</p>
+  <div class="grid">
+    <div class="card feat"><span class="ic">🎁</span><h3>Primer mes con descuento</h3><p>Todos los planes tienen precio especial el primer mes. Por ejemplo, G9 Stone por 3,00 € en vez de 4,50 €.</p></div>
+    <div class="card feat"><span class="ic">📦</span><h3>Prepago de 3 meses</h3><p>Descuento aún mayor sobre el total, y te regalamos +10 GB de almacenamiento y +1 slot de backup.</p></div>
+    <div class="card feat"><span class="ic">🧪</span><h3>Prueba gratuita de 3 días</h3><p>Plan G9 Trial: 4 GB RAM, 2 vCPU y 15 GB HDD (nodo Standard) durante 3 días naturales. Familiarízate con el panel y haz una prueba real de rendimiento y latencia antes de contratar. Una prueba por persona o grupo, sujeta a disponibilidad. Si te quedas, conservas tu mundo y configuración.</p></div>
+  </div>
+</div></section>
+
+<section id="planes" class="alt"><div class="w">
+  <h2>Planes</h2>
+  <p class="sub">Dos gamas según el tipo de servidor. Toda la RAM y la CPU indicadas son tuyas.</p>
+  <div class="tog" role="group" aria-label="Periodo de pago">
+    <button id="bm" class="on" type="button">Mensual</button>
+    <button id="bq" type="button">Prepago 3 meses + regalo</button>
+  </div>
+  <div id="gamas"></div>
+</div></section>
+
+<section class="alt"><div class="w">
+  <h2>Extras opcionales</h2>
+  <p class="sub">Para mundos grandes o configuraciones a medida.</p>
+  <ul class="ex">
+    <li><span>Ampliación de almacenamiento (+30 GB para mundos grandes, Dynmap o BlueMap)</span><b>+1,50 €/mes</b></li>
+    <li><span>Ampliación de copias de seguridad (+3 slots extra)</span><b>+1,00 €/mes</b></li>
+    <li><span>Configuración avanzada a medida (modpacks custom, permisos, mezcla de mods y plugins)</span><b>3,00 € (pago único)</b></li>
+  </ul>
+</div></section>
+
+<section id="abrimos"><div class="w">
+  <div class="card cta">
+    <h2>Abrimos pronto</h2>
+    <p class="sub">Todavía no hay servidores disponibles ni canal de contacto. Mientras tanto, usa la calculadora para ver qué plan encajaría con tu grupo.</p>
+    <a class="btn" href="#calculadora">Prueba la calculadora</a>
+  </div>
+</div></section>
+<footer>© G-Nine Hosting · Servidores de Minecraft dedicados · Próximamente</footer>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+function f(n){return n.toFixed(2).replace(".",",")}
+var P=[
+["s","G9 Stone",4,"DDR3","2 vCPU",20,"HDD",2,"1","Vanilla 1.20+ o Paper con plugins ligeros (4 a 10 jugadores)",4.5,10.5,0,3],
+["s","G9 Iron",6,"DDR3","3 vCPU",30,"HDD",2,"1","Paper con bastantes plugins o modpacks de hasta 60-80 mods (6 a 12 jugadores)",6.5,15.5,0,4.5],
+["s","G9 Gold",8,"DDR3","3 vCPU",45,"HDD",3,"2","Modpacks medianos bien optimizados (8 a 12 jugadores)",8.5,20.5,0,6],
+["s","G9 Standard Full",12,"DDR3","4 vCPU dedicados",80,"HDD",4,"3","Toda la potencia del nodo Standard en exclusiva para tu comunidad",12.5,30,1,9],
+["p","G9 Emerald",6,"DDR4","3 vCPU",30,"SSD",2,"1","Modpacks medianos en 1.20+ con carga instantánea de terreno (6 a 10 jugadores)",9,21.5,0,6.5],
+["p","G9 Diamond",8,"DDR4","4 vCPU",45,"SSD",3,"2","Modpacks pesados (Create avanzado, generación custom) con 8 a 12 jugadores",12,28.5,0,8.5],
+["p","G9 Netherite",10,"DDR4","5 vCPU",60,"SSD",4,"3","Modpacks muy exigentes, mundos muy explorados y alta actividad simultánea",15,36,0,11],
+["p","G9 Pro Dedicated",12,"DDR4","8 vCPU dedicados",100,"SSD",5,"Ilimitadas","Máximo rendimiento sin compartir CPU ni disco con nadie más",18,43.5,1,13.5]
+];
+var G=[
+{k:"s",t:"Gama Standard",c:"Intel i5-4460 a 3,4 GHz · HDD",s:"Recomendada para servidores Vanilla 1.20+, Paper/Purpur con plugins o modpacks ligeros."},
+{k:"p",t:"Gama Pro / Modded",c:"Intel i7-9700K hasta 4,9 GHz · SSD",s:"Diseñada para modpacks pesados (150 a 300+ mods), carga rápida de chunks y cero caídas de TPS."}
+];
+var T=[["Vanilla / pocos plugins",4,0],["Muchos plugins",6,0],["Modpack ligero (hasta 80 mods)",6,0],["Modpack mediano (80-150)",8,0],["Modpack pesado (150-300+)",8,1],["Modpack muy exigente",10,1]];
+var q=false,ti=0,rec="";
+function plans(){
+  $("gamas").innerHTML=G.map(function(g){
+    var h='<div class="gama'+(g.k=="p"?" pro":"")+'"><div class="gh"><h3>'+g.t+'</h3><span class="chip">'+g.c+'</span><span class="tag">Próximamente</span></div><p class="spec">'+g.s+'</p><div class="grid">';
+    P.filter(function(x){return x[0]==g.k}).forEach(function(x){
+      h+='<div class="card plan'+(x[1]==rec?' rec':'')+'">'+(x[1]==rec?'<span class="badge">Tu plan</span>':'')+(x[12]?'<span class="tag">Máquina entera</span>':'')+
+      '<span class="n">'+x[1]+'</span><span class="ramb">'+x[2]+'<small> GB RAM</small></span>'+
+      '<span class="p">'+f(q?x[11]:x[13])+' €<small> '+(q?'/ 3 meses':'el primer mes')+'</small></span>'+
+      '<span class="s">'+(q?'Sale a '+f(x[11]/3)+' €/mes · ahorras '+f(x[10]*3-x[11])+' € · regalo: +10 GB y +1 backup':'Después '+f(x[10])+' €/mes · prepago 3 meses: '+f(x[11])+' €')+'</span>'+
+      '<ul><li><span>RAM</span><b>'+x[3]+'</b></li><li><span>CPU</span><b>'+x[4]+'</b></li><li><span>Disco</span><b>'+(q?x[5]+10:x[5])+' GB '+x[6]+'</b></li><li><span>Backups</span><b>'+(q?x[7]+1:x[7])+' slots</b></li><li><span>MySQL</span><b>'+x[8]+'</b></li></ul>'+
+      '<span class="id">'+x[9]+'</span></div>';
+    });
+    return h+'</div></div>';
+  }).join("");
+  $("bm").className=q?"":"on";$("bq").className=q?"on":"";
+}
+function chips(){
+  $("t").innerHTML=T.map(function(x,i){return '<button type="button" class="'+(i==ti?'on':'')+'" data-i="'+i+'">'+x[0]+'</button>'}).join("");
+  Array.prototype.forEach.call($("t").children,function(b){b.onclick=function(){ti=+b.getAttribute("data-i");chips();calc()}});
+}
+function card(x){return '<b>'+x[1]+'</b> · '+x[2]+' GB '+x[3]+' · '+x[4]+' · '+x[5]+' GB '+x[6]}
+function calc(){
+  var pj=+$("j").value,bv=+$("b").value,b=bv>20?0:bv,t=T[ti];
+  $("jv").textContent=pj>=40?"40 o más":pj+(pj==1?" jugador":" jugadores");
+  $("bv").textContent=b?"hasta "+b+" €/mes":"sin límite";
+  var bonus=pj<=8?0:pj<=15?2:pj<=25?3:4,need=t[1]+bonus,ssd=t[2]||$("ssd").checked,full=$("full").checked,big=$("big").checked;
+  var list=P.filter(function(x){return x[2]>=need&&(!ssd||x[0]=="p")&&(!full||x[12])}).sort(function(a,c){return a[10]-c[10]});
+  var h,m;
+  if(!list.length){
+    m=P[7];
+    h='<div class="lbl">Te recomendamos</div><div class="big">'+m[1]+'</div><div class="why">Necesitarías unos '+need+' GB de RAM, más de lo que ofrece cualquier nodo. Este es el más potente; escríbenos y lo valoramos.</div><div>'+card(m)+'</div>';
+  }else{
+    var within=list.filter(function(x){return !b||x[10]<=b});
+    m=within[0]||list[0];
+    var alt=list[list.indexOf(m)+1],pct=Math.min(100,Math.round(need/m[2]*100));
+    h='<div class="lbl">Te recomendamos</div><div class="big">'+m[1]+'</div><div class="why">Para '+t[0].toLowerCase()+' con '+pj+(pj==1?' jugador':' jugadores')+' conviene mínimo '+need+' GB de RAM'+(ssd?' y SSD':'')+(full?', en máquina entera':'')+'.</div>'+
+    '<div class="meter"><div style="width:'+pct+'%"></div></div><div class="mt"><span>Necesitas ~'+need+' GB</span><span>Plan: '+m[2]+' GB</span></div>'+
+    '<p style="margin:10px 0 0;font-size:.92rem">'+card(m)+'</p>'+
+    '<div class="pr">'+f(m[13])+' € el primer mes</div><div class="why" style="margin:0">Después '+f(m[10])+' €/mes · prepago 3 meses: '+f(m[11])+' € (+10 GB y +1 backup de regalo)'+(big?'. Más +1,50 €/mes de almacenamiento extra.':'.')+'</div>';
+    if(!within.length)h+='<div class="warn">Supera tu presupuesto de '+b+' €/mes, pero es el más barato que cumple lo que pides.</div>';
+    if(alt)h+='<div class="alt2">Con más margen: '+alt[1]+' ('+alt[2]+' GB '+alt[6]+') por '+f(alt[10])+' €/mes.</div>';
+  }
+  $("res").innerHTML=h+'<p style="margin:16px 0 0"><a class="btn" href="#planes" style="margin:0">Ver el plan</a></p>';
+  if(rec!=m[1]){rec=m[1];plans()}
+}
+["j","b","ssd","full","big"].forEach(function(i){$(i).oninput=calc;$(i).onchange=calc});
+$("bm").onclick=function(){q=false;plans()};
+$("bq").onclick=function(){q=true;plans()};
+chips();calc();
+</script>
+</body>
+</html>
